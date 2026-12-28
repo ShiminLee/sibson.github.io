@@ -82,6 +82,7 @@ markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title
 paginate: 5
+strict_front_matter: true
 
 # Default YAML values (more information on Jekyll's site)
 defaults:
@@ -106,6 +107,8 @@ exclude:
   - VOICE.md
   - CNAME
   - Vagrantfile
+  - env
+  - vendor
 
 # prose.io config
 prose:
