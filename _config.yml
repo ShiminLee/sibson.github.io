@@ -103,6 +103,7 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - VOICE.md
   - CNAME
   - Vagrantfile
 
