@@ -105,6 +105,8 @@ exclude:
   - README.md
   - CNAME
   - Vagrantfile
+  - env
+  - vendor
 
 # prose.io config
 prose:
