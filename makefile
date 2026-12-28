@@ -19,7 +19,7 @@ install:
 	rv clean-install
 
 build:
-	$(JEKYLL) build --strict_front_matter
+	$(JEKYLL) build
 
 run:
 	$(JEKYLL) serve --incremental

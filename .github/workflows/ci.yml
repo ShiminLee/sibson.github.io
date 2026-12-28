@@ -19,11 +19,5 @@ jobs:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      - name: Install rv
-        uses: spinel-coop/setup-rv@4891587af7660b624f7d662863afa594934ab3a7  # v1
-
-      - name: Install Ruby and gems
-        run: make install
-
       - name: Build
-        run: make build
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697  # v1.0.13
